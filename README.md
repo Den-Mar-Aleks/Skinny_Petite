@@ -34,10 +34,12 @@ ver — testing
 
 <br>
 
+<img src="https://huggingface.co/dmsnoa/Skinny_Petite/resolve/main/Flux/fac7186e1582ff6a9df5b98a93ed6b53.png" width="260"><br>
 <img src="https://huggingface.co/dmsnoa/Skinny_Petite/resolve/main/Flux/2b2f3d27-e95f-42d4-ce53-b9fc8c367a5c.jfif" width="260"><br>
 <img src="https://huggingface.co/dmsnoa/Skinny_Petite/resolve/main/Flux/3fb6655b-1a26-d3fb-f1b4-4c711c2e9202.jfif" width="260"><br>
-<img src="https://huggingface.co/dmsnoa/Skinny_Petite/resolve/main/Flux/8195f040-64ce-192a-8c30-03fef9dea307.jfif" width="260"><br>
-<img src="https://huggingface.co/dmsnoa/Skinny_Petite/resolve/main/Flux/fac7186e1582ff6a9df5b9a93ed6b533.png" width="260">
+<img src="https://huggingface.co/dmsnoa/Skinny_Petite/resolve/main/Flux/8195f040-64ce-192a-8c30-03fef9dea307.jfif" width="260">
+
+
 
 </td>
 </tr>
